@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/jquery/jquery/main/src/core.js
+https://raw.githubusercontent.com/vinta/awesome-python/main/README.md
